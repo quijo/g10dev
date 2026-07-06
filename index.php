@@ -12,3 +12,4 @@ $isSingle = false;
 //floating
 $float = 1.5;
 
+echo 'check';
